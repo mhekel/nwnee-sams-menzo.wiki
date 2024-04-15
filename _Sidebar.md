@@ -6,7 +6,7 @@
 ***
 # Races/Subraces
 ## Races
-## [Subraces](page2)
+## [Subraces](https://github.com/mhekel/nwnee-sams-menzo/wiki/Subrace-Changes/)
 
 ***
 
